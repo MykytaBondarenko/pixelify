@@ -1,7 +1,7 @@
 '''
-python3 image.py
-python3 image.py ./pictures/image.smth
-python3 image.py ./pictures/image.smth scale(int)
+python3 pixelify.py
+python3 pixelify.py ./pictures/image.smth
+python3 pixelify.py ./pictures/image.smth scale(int)
 Change following variables:
     color - if you want your image to be colorful or not
     use_palette - wether to use a certain palette or not (if color == True)
